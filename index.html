@@ -39,9 +39,17 @@ html{scrollbar-width:thin;scrollbar-color:#3a4160 #0b0d13}
 ::-webkit-scrollbar-thumb{background:linear-gradient(#7c5cff,#22c55e);border-radius:10px;border:3px solid #0b0d13}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(#9279ff,#3ddc7a)}
 .brand svg{border-radius:8px}
-.lang{background:#171b26;color:#e9ecf5;border:1px solid #222736;border-radius:10px;padding:9px 8px;font:inherit;font-size:14px;cursor:pointer;max-width:130px}</style></head><body>
+.lang{background:#171b26;color:#e9ecf5;border:1px solid #222736;border-radius:10px;padding:9px 8px;font:inherit;font-size:14px;cursor:pointer;max-width:130px}
+nav .wrap{gap:18px;max-width:1200px}
+nav a,nav .btn,.brand{white-space:nowrap}
+nav .links{gap:20px;flex-wrap:nowrap}
+nav .btn{padding:9px 16px;font-size:14px}
+nav .lang{padding:8px;font-size:14px;width:auto}
+@media(max-width:1150px){nav .links{display:none}}
+@media(max-width:640px){nav .btn.ghost,nav .lang{display:none}}
+</style></head><body>
 <nav><div class="wrap"><a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#lg)"/><circle cx="24" cy="11.5" r="5" fill="#fff"/><path d="M8.5 15h8l7.5 15 7.5-15h8L28 41h-8z" fill="#fff"/></svg>Vision ChessAI</a>
-<div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="dashboard.html">Dashboard</a></div>
+<div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a></div>
 <select class="lang" id="langSel" aria-label="Language" data-noi18n></select><a class="btn ghost" href="dashboard.html">Dashboard</a><a class="btn ghost" href="#" id="auth">Log in</a><a class="btn dl" href="#" data-dl>Download free</a></div></nav>
 
 <header class="hero"><div class="wrap">
