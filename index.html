@@ -41,15 +41,15 @@ html{scrollbar-width:thin;scrollbar-color:#3a4160 #0b0d13}
 .brand svg{border-radius:8px}
 </style></head><body>
 <nav><div class="wrap"><a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#lg)"/><circle cx="24" cy="11.5" r="5" fill="#fff"/><path d="M8.5 15h8l7.5 15 7.5-15h8L28 41h-8z" fill="#fff"/></svg>Vision ChessAI</a>
-<div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="#dashboard">Dashboard</a></div>
-<a class="btn ghost" href="#dashboard" id="dashBtn">Dashboard</a><a class="btn ghost" href="#" id="auth">Log in</a><a class="btn dl" href="#" data-dl>Download free</a></div></nav>
+<div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="dashboard.html">Dashboard</a></div>
+<a class="btn ghost" href="dashboard.html">Dashboard</a><a class="btn ghost" href="#" id="auth">Log in</a><a class="btn dl" href="#" data-dl>Download free</a></div></nav>
 
 <header class="hero"><div class="wrap">
 <span class="pill"><b>&bull;</b> 100% free · works on chess.com &amp; lichess.org</span>
 <h1>Know your next move.<br><span>Understand why.</span></h1>
-<p>Vision ChessAI shows the best move right on the board with arrows. Stockfish finds it, Groq AI explains it in plain words, so you actually improve.</p>
+<p>Vision ChessAI shows the best move right on the board with arrows. Multi-threaded Stockfish 19 finds it, brilliant sacrifices get flagged, master games back it up, and Groq AI explains it.</p>
 <div class="cta"><a class="btn dl" href="#" data-dl>Download for Chrome</a><a class="btn ghost" href="#how">See how it works</a></div>
-<div class="stats"><div><b>Stockfish 19</b>engine, runs locally</div><div><b>Groq AI</b>instant explanations</div><div><b>$0</b>no account, no paywall</div></div>
+<div class="stats"><div><b>Stockfish 19</b>multi-threaded, local</div><div><b>Groq AI</b>instant explanations</div><div><b>$0</b>no account, no paywall</div></div>
 <div class="demo">
 <div class="board" id="board"><svg class="arrow" viewBox="0 0 8 8"><defs><marker id="h" markerWidth="4" markerHeight="4" refX="2.2" refY="2" orient="auto"><polygon points="0,0 4,2 0,4" fill="#22c55e"/></marker></defs><line x1="6.5" y1="7.5" x2="5.65" y2="5.85" stroke="#22c55e" stroke-width=".26" stroke-linecap="round" marker-end="url(#h)" opacity=".85"/></svg></div>
 <div class="panel"><span class="ev">+0.64</span><div style="color:var(--mut);font-size:13px">Best move</div><div class="best">Nf3</div><div style="color:var(--mut);font-size:13px">g1 → f3 · depth 18</div>
@@ -57,24 +57,16 @@ html{scrollbar-width:thin;scrollbar-color:#3a4160 #0b0d13}
 </div></header>
 
 
-<section id="dashboard" style="display:none;border-top:1px solid var(--line)"><div class="wrap">
- <h2 style="text-align:left">Dashboard</h2><p class="sub" style="text-align:left;margin:0 0 28px" id="dwho"></p>
- <div class="grid">
-  <div class="card"><h3>Vision ChessAI</h3><p>Version 1.0.0 &middot; Chrome / Edge / Brave</p><p style="margin:14px 0"><a class="btn dl" href="#" data-dl>Download extension</a></p><p style="font-size:13px">Unzip, open chrome://extensions, enable Developer mode, Load unpacked.</p></div>
-  <div class="card"><h3>Setup checklist</h3><div id="chk" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;font-size:15px;color:var(--mut)"></div></div>
-  <div class="card"><h3>Your tools</h3><p>Best-move arrow, Groq coach, ask-the-coach chat, Opponent Scout for Lichess players.</p><p style="margin-top:12px;font-size:13px">Free Groq key: console.groq.com/keys</p></div>
-  <div class="card"><h3>What's new</h3><p>1.0.0 &middot; Opponent Scout<br>1.0.0 &middot; One best move only<br>1.0.0 &middot; Groq explanations</p></div>
- </div></div></section>
 <section id="how"><div class="wrap"><h2>How it works</h2><p class="sub">Chess AI chatbots invent illegal moves. So we use a real engine for the move and AI only for the explanation.</p>
 <div class="steps"><div class="step"><h3>Read the board</h3><p>The extension reads your live position on chess.com or lichess.</p></div><div class="step"><h3>Stockfish calculates</h3><p>A world-class engine runs inside your browser and finds the best move.</p></div><div class="step"><h3>Arrows appear</h3><p>One clear green arrow shows exactly where to move.</p></div><div class="step"><h3>Groq explains</h3><p>Get the idea, the threats and the plan, and ask follow-up questions.</p></div></div></div></section>
 
 <section id="features"><div class="wrap"><h2>Everything you need</h2><p class="sub">Small, fast and private.</p>
 <div class="grid">
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><h3>Best-move arrows</h3><p>The single best move drawn directly on the board, updated every move.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><h3>One perfect arrow</h3><p>A single best move drawn on the board. No clutter, no guessing.</p></div>
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 6a3 3 0 0 0-3 3 3 3 0 0 0 1 5 3 3 0 0 0 5 3M17 6a3 3 0 0 1 3 3 3 3 0 0 1-1 5 3 3 0 0 1-5 3"/></svg></div><h3>Plain-language coach</h3><p>Idea, danger and plan for every position, powered by Groq.</p></div>
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Ask anything</h3><p>"Why not castle?" Ask the coach about the exact position.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Eval and verdict</h3><p>Instantly see who is better and by how much.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></div><h3>Your settings</h3><p>Depth, think time, auto-analyze, my-turn-only and model choice.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Brilliant mode</h3><p>Finds sound sacrifices and marks them with a !! badge when the position allows one.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></div><h3>Master games</h3><p>See what grandmasters played in your exact position, and how it scored.</p></div>
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>Opponent Scout</h3><p>Look up a Lichess opponent: favorite openings, win rates and a game plan.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a99bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Private</h3><p>The engine runs locally. Your Groq key never leaves your browser.</p></div></div></div></section>
 
 <section id="install"><div class="wrap"><h2>Install in 1 minute</h2><p class="sub">Works in Chrome, Edge and Brave.</p>
@@ -125,23 +117,7 @@ $('form').onsubmit=async e=>{e.preventDefault();const em=$('em').value.trim().to
  localStorage.setItem('vc_session',em);ui();close();download()};})();
 </script>
 
-<script>
-(()=>{const u=localStorage.getItem('vc_session');const d=document.getElementById('dashboard');
-const items=['Download the zip and unzip it','Load it in chrome://extensions (Developer mode)','Paste your free Groq key in the popup','Open a game on chess.com or lichess.org'];
-const st=JSON.parse(localStorage.getItem('vc_chk')||'{}');
-const box=document.getElementById('chk');
-items.forEach((t,i)=>{const l=document.createElement('label');l.style.cssText='display:flex;gap:10px;align-items:center;cursor:pointer';const c=document.createElement('input');c.type='checkbox';c.checked=!!st[i];c.style.accentColor='#7c5cff';c.onchange=()=>{st[i]=c.checked;localStorage.setItem('vc_chk',JSON.stringify(st))};l.append(c,document.createTextNode(t));box.appendChild(l)});
-function show(){const s=localStorage.getItem('vc_session');d.style.display=s?'block':'none';document.getElementById('dwho').textContent=s?'Signed in as '+s:''}
-show();addEventListener('storage',show);
-const a=document.getElementById('auth');if(a)new MutationObserver(show).observe(a,{childList:true,characterData:true,subtree:true});
-})();
-</script>
 
-<script>
-(()=>{const b=document.getElementById('dashBtn'),a=document.getElementById('auth');
-b.addEventListener('click',e=>{if(!localStorage.getItem('vc_session')){e.preventDefault();sessionStorage.setItem('vc_goto','1');a.click();}
- else{e.preventDefault();document.getElementById('dashboard').style.display='block';document.getElementById('dashboard').scrollIntoView({behavior:'smooth'});}});
-new MutationObserver(()=>{if(localStorage.getItem('vc_session')&&sessionStorage.getItem('vc_goto')){sessionStorage.removeItem('vc_goto');setTimeout(()=>{const d=document.getElementById('dashboard');d.style.display='block';d.scrollIntoView({behavior:'smooth'})},300)}}).observe(a,{childList:true,characterData:true,subtree:true});
-})();
-</script>
+
+
 </body></html>
